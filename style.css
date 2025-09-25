@@ -1,0 +1,32 @@
+body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  background-image: url(magnolia.webp);
+}
+
+
+
+body {
+  padding: 0;
+  margin: 0;
+}
+
+header,
+nav,
+article,
+aside,
+footer {
+  padding: 5px;
+}
+
+header {
+  background-color: #c76acc;
+}
+footer {
+  background-color: #c76acc;
+}
+ul {
+  display: flex;
+  gap: 1rem;
+}
